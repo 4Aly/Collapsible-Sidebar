@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  font-family: Poppins, Arial;
+  margin: 0;
+  padding: 0;
+}
+
+.toggler img {
+  background: rgb(32, 32, 32);
+  width: 75px;
+  margin: 1em;
+  border-radius: 15px;
+  box-shadow: 0px 0px 15px black;
+}
+
+.toggler img {
+  background: rgb(32, 32, 32);
+  width: 75px;
+  margin: 1em;
+  border-radius: 15px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.toggler img:hover {
+  background: rgb(126, 126, 126);
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  background: rgb(32, 32, 32);
+  padding: 3em 2em;
+  border-radius: 15px;
+  margin: 0em 1em;
+  top: 7em;
+  gap: 0.1em;
+  left: -350px;
+  transition: 0.5s;
+  box-shadow: 0px 0px 15px black;
+}
+
+.sidebar a {
+  display: flex;
+  gap: 0.7em;
+  text-decoration: none;
+  color: white;
+  font-size: 1.7em;
+  padding: 0.5em;
+  border-radius: 15px;
+  transition: 0.2s;
+}
+
+.sidebar a i {
+  font-size: 1.4em;
+}
+
+.sidebar a:hover {
+  background: rgb(126, 126, 126);
+  color: rgb(32, 32, 32);
+}
+
+.sidebar.open {
+  left: 0px;
+  transition: 0.5s;
+}
